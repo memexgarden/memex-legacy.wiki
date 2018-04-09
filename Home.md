@@ -1,1 +1,1 @@
-Welcome to the Memex wiki!
+This Wiki serves as the temporary place to document the components of Memex. For collaborative development of this Wiki, we use topic-based issues for discussion, after which a member of the core team updates relevant pages accordingly.
